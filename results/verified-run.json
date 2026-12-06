@@ -10,15 +10,15 @@
     "browserVersion": "159.0.8154.6"
   },
   "stats": {
-    "startTime": "2026-12-06T11:31:14.512Z",
-    "duration": 14731.603000000001,
+    "startTime": "2026-12-06T11:40:57.665Z",
+    "duration": 7035.5419999999995,
     "expected": 2,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
   "sourceSha256": {
-    "tests/shop.spec.js": "3aec4afc49a987d52e1f432be9e949c120ad8a323642cfde2372e0ba0cb9488f",
+    "tests/shop.spec.js": "0a687d456cf174a29dea78e30768c37f96ff93aa3d1c82566cffde374df26a31",
     "playwright.config.js": "247429c0ebe06ea3c8d1374658d3a28b98dbc29adbb875d25b6baa70173b0650",
     "package-lock.json": "fc71dbbc0079a3d0ebded33ea1b5d7caef18089339225a60308e53df5ea2f6f8"
   },
@@ -32,8 +32,8 @@
       "attempts": [
         {
           "status": "passed",
-          "durationMs": 3901,
-          "startTime": "2026-12-06T11:31:15.559Z",
+          "durationMs": 3129,
+          "startTime": "2026-12-06T11:40:58.740Z",
           "retry": 0,
           "errors": []
         }
@@ -42,14 +42,14 @@
     {
       "title": "AUTO-02 | locked-out customer cannot enter inventory",
       "file": "tests/shop.spec.js",
-      "line": 43,
+      "line": 48,
       "project": "chromium",
       "outcome": "expected",
       "attempts": [
         {
           "status": "passed",
-          "durationMs": 2397,
-          "startTime": "2026-12-06T11:31:26.694Z",
+          "durationMs": 2457,
+          "startTime": "2026-12-06T11:41:02.087Z",
           "retry": 0,
           "errors": []
         }
