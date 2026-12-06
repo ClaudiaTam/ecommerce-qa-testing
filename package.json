@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-qa-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small SauceDemo QA portfolio: manual test design and Playwright smoke tests",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}
