@@ -31,14 +31,19 @@ The preceding screenshot attempt had one failed checkout test and one passed loc
 
 | Suite | Planned | Pass | Fail | Blocked | Not Run |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Manual QA | 12 | 2 | 0 | 0 | 10 |
+| Manual QA | 12 | 3 | 0 | 0 | 9 |
 | Simulated UAT | 3 | 1 | 0 | 0 | 2 |
-| **Total manual** | **15** | **3** | **0** | **0** | **12** |
+| **Total manual** | **15** | **4** | **0** | **0** | **11** |
 
 - **TC-01:** The Products page opened and the product list was visible. [Evidence](../docs/images/manual/TC-01-valid-login.png)
 - **TC-04:** The locked-out error appeared; the login page stayed visible and the Products page did not open. [Evidence](../docs/images/manual/TC-04-locked-account.png)
+- **TC-11:** Clicking Continue with the postal code blank kept Checkout: Your Information open and displayed “Error: Postal Code is required.” Checkout Overview did not open. [Evidence](../docs/images/manual/TC-11-postal-code-required.png)
 - **UAT-01:** One Backpack, $29.99 subtotal, $2.40 displayed tax and $32.39 total. The thank-you message appeared and the cart badge cleared. [Review](../docs/images/manual/UAT-01-checkout-overview.png) · [Confirmation](../docs/images/manual/UAT-01-checkout-complete.png)
+
+## Local Playwright execution: 11 December 2026
+
+Claudia ran the two existing tests in separate headed Chromium runs. AUTO-01 (one-item checkout) passed in 11.1 seconds; AUTO-02 (locked-account login) passed in 4.6 seconds. These local results are separate from the 6 December Codex-assisted run and its committed evidence.
 
 ## Remaining work and recommendation
 
-Twelve manual cases remain Not Run. No stakeholder acceptance or UAT sign-off was obtained. The checks did not cover the applicable tax rate, real payment or shipping, other devices or browsers, accessibility, security, or backend persistence. Full test-cycle exit criteria are not met. Continue the remaining manual cases and investigate any mismatch against the inferred requirements.
+Eleven manual cases remain Not Run. No stakeholder acceptance or UAT sign-off was obtained. The checks did not cover the applicable tax rate, real payment or shipping, other devices or browsers, accessibility, security, or backend persistence. Full test-cycle exit criteria are not met. Continue the remaining manual cases and investigate any mismatch against the inferred requirements.
