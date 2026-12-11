@@ -6,7 +6,19 @@ The task: check that a customer buys the right item at the right total—and tha
 
 | Automated checks | Manual test designs | Business acceptance |
 | :---: | :---: | :---: |
-| **2 / 2 passed** on the latest run | **15 designed · Not Run** | **3 simulated UAT scenarios** within the 15; no stakeholder sign-off |
+| **2 / 2 passed** on 6 December 2026 (Codex-assisted) | **3 / 15 passed**, 12 Not Run | **1 / 3 simulated UAT scenarios passed**; no stakeholder sign-off |
+
+## Manual testing: 11 December 2026
+
+I manually tested valid login, locked-account login, and one-item checkout in Chrome. All three passed. The checkout showed one Backpack and the correct displayed total ($29.99 + $2.40 = $32.39), then showed the order confirmation and cleared the cart badge.
+
+| Case | Result | Screenshot evidence |
+| --- | --- | --- |
+| TC-01: Valid login | Pass | [Products page](docs/images/manual/TC-01-valid-login.png) |
+| TC-04: Locked account | Pass | [Login rejection](docs/images/manual/TC-04-locked-account.png) |
+| UAT-01: One-item checkout (simulated UAT) | Pass | [Checkout review](docs/images/manual/UAT-01-checkout-overview.png) · [Order confirmation](docs/images/manual/UAT-01-checkout-complete.png) |
+
+The other 12 cases remain Not Run. The Playwright examples below are from a separate Codex-assisted run on 6 December 2026.
 
 ## 1. Follow the shopping journey
 
@@ -69,7 +81,7 @@ Screenshots come from the latest successful Playwright run on **6 December 2026*
 | Acceptance criteria | A shopper removes an unwanted item before paying | Simulated UAT-03 in the CSV; **Not Run** |
 | Browser automation | Click, fill, navigate and assert visible outcomes | [Two JavaScript scenarios](tests/shop.spec.js) |
 | Failure investigation | Six product matches revealed a page-transition timing issue | [Actual debugging example](docs/test-debugging.md) |
-| Evidence and reporting | Keep passed automation separate from unexecuted manual cases | [Execution summary](results/execution-summary.md) |
+| Evidence and reporting | Keep manual and automated results separate | [Execution summary](results/execution-summary.md) |
 
 ### One example of turning a user goal into a test
 
@@ -92,9 +104,9 @@ The screenshot attempt initially produced **1 failed / 1 passed**. The script wa
 
 ## Scope and authorship
 
-This is an **AI-assisted learning project**, not client work or a uTest engagement. The artifacts show techniques practiced; they do not establish independent proficiency. Requirements are inferred and UAT scenarios are role-play exercises. All 15 manual cases remain Not Run. No verified product defect was found in the two automated paths; other paths may contain defects.
+This is an **AI-assisted learning project**, not client work or a uTest engagement. The artifacts show techniques practiced; they do not establish independent proficiency. Requirements are inferred and UAT scenarios are role-play exercises. Three manual cases passed, including one simulated UAT scenario; 12 remain Not Run. No verified product defect was found in the two automated paths; other paths may contain defects.
 
-Only desktop Chromium was executed. Accessibility, mobile, other browsers, security, load, backend persistence and real payments were not tested. [Bug report template](docs/bug-report-template.md) · [Test summary template](docs/test-summary-template.md)
+Manual checks used desktop Chrome; the automated run used headless desktop Chromium. Accessibility, mobile, other browsers, security, load, backend persistence and real payments were not tested. [Bug report template](docs/bug-report-template.md) · [Test summary template](docs/test-summary-template.md)
 
 ## Run locally
 

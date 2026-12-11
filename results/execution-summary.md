@@ -24,6 +24,21 @@
 
 The preceding screenshot attempt had one failed checkout test and one passed locked-account test. A product-name assertion matched six inventory elements before the cart transition completed. Explicit destination-URL assertions were added before page-content checks; the run above is the successful rerun. See the [test debugging record](../docs/test-debugging.md). This is not a verified product defect.
 
+## Manual execution: 11 December 2026
+
+- Executor: Claudia, using Google Chrome on desktop. The screenshots show Incognito mode; browser version was not recorded.
+- Target: SauceDemo, using public demo accounts. This run is separate from the Codex-assisted Playwright results above.
+
+| Suite | Planned | Pass | Fail | Blocked | Not Run |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Manual QA | 12 | 2 | 0 | 0 | 10 |
+| Simulated UAT | 3 | 1 | 0 | 0 | 2 |
+| **Total manual** | **15** | **3** | **0** | **0** | **12** |
+
+- **TC-01:** The Products page opened and the product list was visible. [Evidence](../docs/images/manual/TC-01-valid-login.png)
+- **TC-04:** The locked-out error appeared; the login page stayed visible and the Products page did not open. [Evidence](../docs/images/manual/TC-04-locked-account.png)
+- **UAT-01:** One Backpack, $29.99 subtotal, $2.40 displayed tax and $32.39 total. The thank-you message appeared and the cart badge cleared. [Review](../docs/images/manual/UAT-01-checkout-overview.png) · [Confirmation](../docs/images/manual/UAT-01-checkout-complete.png)
+
 ## Remaining work and recommendation
 
-Manual cases were designed but not executed. Automated overlap does not change their status. No stakeholder acceptance or UAT sign-off was obtained. Other browsers/devices, accessibility, security, payment processing and backend persistence were not tested. The two smoke paths passed; the full test-cycle exit criteria are not met. Execute the manual suite next and investigate any mismatch against the inferred requirements.
+Twelve manual cases remain Not Run. No stakeholder acceptance or UAT sign-off was obtained. The checks did not cover the applicable tax rate, real payment or shipping, other devices or browsers, accessibility, security, or backend persistence. Full test-cycle exit criteria are not met. Continue the remaining manual cases and investigate any mismatch against the inferred requirements.
