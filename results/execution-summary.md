@@ -44,6 +44,16 @@ The preceding screenshot attempt had one failed checkout test and one passed loc
 
 Claudia ran the two existing tests in separate headed Chromium runs. AUTO-01 (one-item checkout) passed in 11.1 seconds; AUTO-02 (locked-account login) passed in 4.6 seconds. These local results are separate from the 6 December Codex-assisted run and its committed evidence.
 
-## Remaining work and recommendation
+## Manual execution update: reported 14 December 2026 (Hong Kong time)
 
-Eleven manual cases remain Not Run. No stakeholder acceptance or UAT sign-off was obtained. The checks did not cover the applicable tax rate, real payment or shipping, other devices or browsers, accessibility, security, or backend persistence. Full test-cycle exit criteria are not met. Continue the remaining manual cases and investigate any mismatch against the inferred requirements.
+Claudia reported executing and passing all 11 remaining cases: TC-02, TC-03, TC-05 through TC-10, TC-12, UAT-02 and UAT-03. For TC-08, she confirmed that the cart showed no items and the cart badge disappeared. The other ten outcomes are recorded as reported passes; detailed observations and new screenshots were not supplied.
+
+| Suite | Planned | Pass | Fail | Blocked | Not Run |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Manual QA | 12 | 12 | 0 | 0 | 0 |
+| Simulated UAT | 3 | 3 | 0 | 0 | 0 |
+| **Total manual** | **15** | **15** | **0** | **0** | **0** |
+
+## Scope and limitations
+
+All planned manual cases have a reported outcome. No stakeholder acceptance or UAT sign-off was obtained. The checks did not cover the applicable tax rate, real payment or shipping, other devices or browsers, accessibility, security, or backend persistence.

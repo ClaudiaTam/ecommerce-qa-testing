@@ -4,9 +4,9 @@
 
 The task: check that a customer buys the right item at the right total—and that a locked account stays out.
 
-| Automated checks | Manual test designs | Business acceptance |
+| Automated checks | Manual execution | Business acceptance |
 | :---: | :---: | :---: |
-| **2 / 2 passed** locally on 11 December 2026 (separate Chromium runs) | **4 / 15 passed**, 11 Not Run | **1 / 3 simulated UAT scenarios passed**; no stakeholder sign-off |
+| **2 / 2 passed** locally on 11 December 2026 (separate Chromium runs) | **15 / 15 passed** (including 3 simulated UAT cases) | **3 / 3 simulated UAT scenarios passed**; no stakeholder sign-off |
 
 ## Manual testing: 11 December 2026
 
@@ -19,7 +19,7 @@ I manually tested valid login, locked-account login, a blank postal code, and on
 | TC-11: Blank postal code | Pass | [Required-field message](docs/images/manual/TC-11-postal-code-required.png) |
 | UAT-01: One-item checkout (simulated UAT) | Pass | [Checkout review](docs/images/manual/UAT-01-checkout-overview.png) · [Order confirmation](docs/images/manual/UAT-01-checkout-complete.png) |
 
-The other 11 cases remain Not Run. I also ran the existing AUTO-01 and AUTO-02 checks locally in Chromium on 11 December. Both passed in separate runs. The Playwright screenshots below are from the 6 December Codex-assisted run.
+I ran the remaining 11 manual cases and reported all as passed on 14 December 2026 (Hong Kong time). The table above shows the four earlier passes with screenshots; the later cases have no new screenshots. I also ran the existing AUTO-01 and AUTO-02 checks locally in Chromium on 11 December. Both passed in separate runs. The Playwright screenshots below are from the 6 December Codex-assisted run.
 
 ## 1. Follow the shopping journey
 
@@ -79,7 +79,7 @@ Screenshots come from the recorded Codex-assisted Playwright run on **6 December
 | --- | --- | --- |
 | Risk-based planning | Prioritize blocked checkout and incorrect totals | [Concise test plan](docs/test-plan.md) |
 | Positive and negative test design | Valid login vs. incorrect password vs. locked account | [15 test cases](manual/test-cases.csv) |
-| Acceptance criteria | A shopper removes an unwanted item before paying | Simulated UAT-03 in the CSV; **Not Run** |
+| Acceptance criteria | A shopper removes an unwanted item before paying | Simulated UAT-03 in the CSV; **Pass** (self-reported) |
 | Browser automation | Click, fill, navigate and assert visible outcomes | [Two JavaScript scenarios](tests/shop.spec.js) |
 | Failure investigation | Six product matches revealed a page-transition timing issue | [Actual debugging example](docs/test-debugging.md) |
 | Evidence and reporting | Keep manual and automated results separate | [Execution summary](results/execution-summary.md) |
@@ -89,7 +89,7 @@ Screenshots come from the recorded Codex-assisted Playwright run on **6 December
 > **Goal:** “I changed my mind. I only want the Bike Light.”<br>
 > **Steps:** add Backpack + Bike Light → remove Backpack → review checkout.<br>
 > **Acceptance criteria:** only Bike Light remains; quantity is 1; subtotal matches its price; total includes displayed tax.<br>
-> **Status:** simulated UAT design, **Not Run**.
+> **Status:** simulated UAT, **Pass** (self-reported).
 
 ## 4. What happened when a test failed?
 
@@ -105,7 +105,7 @@ The screenshot attempt initially produced **1 failed / 1 passed**. The script wa
 
 ## Scope and authorship
 
-This is an **AI-assisted learning project**, not client work or a uTest engagement. The artifacts show techniques practiced; they do not establish independent proficiency. Requirements are inferred and UAT scenarios are role-play exercises. Four manual cases passed, including one simulated UAT scenario; 11 remain Not Run. No verified product defect was found in the two automated paths; other paths may contain defects.
+This is an **AI-assisted learning project**, not client work or a uTest engagement. The artifacts show techniques practiced; they do not establish independent proficiency. Requirements are inferred and UAT scenarios are role-play exercises. All 15 planned manual cases passed as reported, including three simulated UAT scenarios. No verified product defect was found in the two automated paths; other paths may contain defects.
 
 Manual checks used desktop Chrome; the 6 December automated run used headless desktop Chromium, and the 11 December runs used headed desktop Chromium. Accessibility, mobile, other browsers, security, load, backend persistence and real payments were not tested. [Bug report template](docs/bug-report-template.md) · [Test summary template](docs/test-summary-template.md)
 
